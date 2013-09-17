@@ -6,10 +6,10 @@ Welcome to the ona wiki!
 
 [How to use the Map View](https://github.com/onaio/ona/wiki/How-to-use-the-Map-View)
 
-XLS Form Authoring
+[XLS Form Authoring](https://github.com/onaio/ona/wiki/XLS-Form-Authoring)
 
-How the settings tab works
+[How the settings tab works](https://github.com/onaio/ona/wiki/How-the-settings-tab-works)
 
-How to share forms
+[How to share forms](https://github.com/onaio/ona/wiki/How-to-share-forms)
 
-Viewing submitted data
+[Viewing submitted data](https://github.com/onaio/ona/wiki/Viewing-submitted-data)
