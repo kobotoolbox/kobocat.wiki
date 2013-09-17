@@ -18,7 +18,7 @@ To view the data for a specific point:
 
 1. Click on any of the submission points and the submitted data for that point will pop-up. Once the data is displayed, you can either Delete Submission Data or Edit Submission Data from here, as shown on the image below:
 
-### How to add submission on a specific location
+### How to add submissions on a specific location
 1. On the top most part of the left hand side on the map, click on the **Map** icon to add a submission on a specific location as shown on the image below:
 1. Then, click on the map to place the marker
 1. The web form will pop-up, fill the form and submit the data.
