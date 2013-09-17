@@ -7,3 +7,9 @@ Welcome to the ona wiki!
 [How to use the Map View](https://github.com/onaio/ona/wiki/How-to-use-the-Map-View)
 
 XLS Form Authoring
+
+How the settings tab works
+
+How to share forms
+
+Viewing submitted data
