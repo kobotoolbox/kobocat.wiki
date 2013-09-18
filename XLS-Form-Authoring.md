@@ -115,5 +115,17 @@ The xlsform syntax can be illustrated as follows:
 | ------ | ------ | ------ | ------ | ------ | 
 | select_one birds |  bird | What bird did you see? | Some birds have included images or audio. | question.wav  |
 
+**Choices worksheet:**
+
+| list name | name | label | image | 
+| ------ | ------ | ------ | ------ |
+| birds | eagle  | Eagle | eagle.png |
+| birds | kingfisher | Kingfisher | kingfisher.png |
+| birds | pigeon | Pigeon | pigeon.png | 
+
+
+
+
+
 
 
