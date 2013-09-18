@@ -34,3 +34,28 @@ See the new cascading select illustrated in this xls form [New Cascading Select]
 The new form of cascading selects supports multiple languages. Create a label column for each of the languages on the survey and choices worksheets. The syntax for multiple languages in cascades is as follows: 
 
 **Survey worksheet:**
+
+| type | name | label::English | label::French | choice_filter |
+| ------ | ------ | ------ | ------ | ------ | 
+| select_one country | country | Country | Pays |  |
+| select_one cities | cities | Cities | Villes | country=${country} |
+
+**Choices worksheet:**
+
+| list name | name | label::English | label::French | country |
+| ------ | ------ | ------ | ------ | ------ |
+| country | usa | Usa | États-Unis |  |
+| country | france | France | France |  |
+| country | southafrica | South Africa | Afrique du Sud |  |
+| country | southkorea | South Korea | Corée du Sud |  |
+| cities | newyork | New York | New York | usa |
+| cities | losangeles | Los Angeles | Los Angeles | usa |
+| cities | paris | Paris | Paris | france |
+| cities | nice | Nice | Nice | france |
+| cities | capetown | Capetown | Capetown | southafrica |
+| cities | johannesburg | Johannesburg | Johannesburg | southafrica |
+| cities | seoul | Seoul | Seoul | southkorea |
+| cities | daegu | Daegu | Daegu | southkorea |
+
+
+
