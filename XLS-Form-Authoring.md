@@ -29,7 +29,7 @@ The new cascading select uses the **select_one** fields and has a **choice_filte
 
 See the new cascading select illustrated in this xls form [New Cascading Select](https://formhub.org/formhub_demo/forms/new_cascading_example)
 
-### Multiple language support in cascades
+#### Multiple language support in cascades
 
 The new form of cascading selects supports multiple languages. Create a label column for each of the languages on the survey and choices worksheets. The syntax for multiple languages in cascades is as follows: 
 
@@ -73,13 +73,27 @@ For clear understanding on the capture of signature on an Android  phone, we wil
 
 **How to capture signature on an Android phone**
 
-1. On ODK Collect main menu , select **Fill Blank Form**. You will be able to see a list of forms on your phone.
-1. Click on __**consent_signatures**__
-1. Tap the forward arrow button to proceed or swipe the screen (depending on your Navigation settings).
-1. After reading the consent, click on the checkbox to continue.
-1. To capture the signature click on **Gather Signature**, a blank screen will display as shown below.
-1. Sign by tracing designs with your fingertips.
-1. Then, click **Save** and **Close** if you are satisfied with the design, if you would like to redo the signature, click on the **Reset tab** and trace the design with your finger again.
+* On ODK Collect main menu , select **Fill Blank Form**. You will be able to see a list of forms on your phone.
+![](http://farm3.staticflickr.com/2872/9802813914_51b00c646c_o.png)
+
+* Click on __**consent_signatures**__
+* Tap the forward arrow button to proceed or swipe the screen (depending on your Navigation settings).
+
+![](http://farm3.staticflickr.com/2805/9802815574_6eecd82a67_o.png)
+
+* After reading the consent, click on the checkbox to continue.
+
+![](http://farm4.staticflickr.com/3825/9802831446_1b2c38fe67_o.png)
+
+* To capture the signature click on **Gather Signature**, a blank screen will display as shown below.
+
+![](http://farm4.staticflickr.com/3678/9802834506_d836251f95.jpg)
+
+* Sign by tracing designs with your fingertips.
+
+![](http://farm4.staticflickr.com/3752/9802805755_45ffaf779e_o.png)
+
+* Then, click on the **Save** and **Close** tab if you are satisfied with the design, if you would like to redo the signature, click on the **Reset** tab and trace the design with your finger again.
 
 ### Constraints
 
@@ -100,10 +114,10 @@ To collect the GPS coordinates, use the syntax below:
 | location | Collect the GPS coordinates |  
 
 **Requirements for collecting GPS coordinates:**
-* Can only be collected on GPS enabled mobile phones
+* GPS enabled mobile phones
 * Data connection either Wi-Fi and mobile network
  
-### How to add media files (image,audio and video) to forms
+### How to add media files (image, audio and video) to forms
 
 Media files can be used as part of the survey questions. The file can either be an image,a video or an audio file. The media files are uploaded to formhub in the **Media section** of the form's page. The filenames are referenced from the xls form in a **media column**.
 
@@ -135,20 +149,36 @@ Two types of multiple choice questions can be authored using XLSForms. The **sel
  * **list name** - contains the name of multiple choice list this choice belongs
  * **name** - holds the value that will be submitted to the database if this choice is selected.
  * **label** - is what will appear on the phone for this choice.
+
+![](http://farm8.staticflickr.com/7320/9802855885_3397cbeca8_o.png)
+
 1. Add a select one question to your survey, where the question type should be **select_one list_name**, **list name** must match a list from the choices worksheet.
 
 On the **survey worksheet**:
 
+![](http://farm4.staticflickr.com/3673/9802942673_0114167b9e_o.png)
+
+On the **choices worksheet**:
+
+![](http://farm8.staticflickr.com/7391/9802947203_3d0fef3ee5_o.png)
 
 **Select_one** question type on an Android phone:
+
+![](http://farm3.staticflickr.com/2833/9802870305_aaab629093_o.png)
 
 #### Authoring questions using the select_multiple question type:
 
 1. Apply step 1 as in select_one question
 1. Add a select multiple question to your survey, where the question type should be **select_multiple list_name**,  **list name** must match a list from the choices worksheet.
 
+![](http://farm8.staticflickr.com/7321/9802910606_d2b54f2404_o.png)
+
 On the **choices** worksheet the syntax is as follows:
 
+![](http://farm4.staticflickr.com/3787/9802928526_ebf7b0fb91_o.png)
+
 **Select_multiple** question type on an Android phone:
+
+![](http://farm4.staticflickr.com/3786/9802894585_c45888f446_o.png)
 
 As shown in the above examples, **select_multiple** question appears with squares while the **select_one** question displays circles.
