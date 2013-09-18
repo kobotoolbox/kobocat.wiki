@@ -91,3 +91,29 @@ For example, if you would like to limit the phone number to only 10 digits the c
 | ------ | ------ | ------ | ------ | ------ |
 |  text | phone_number | Phone number | regex(.,'[0-9]{10}') | numbers |
 
+### How to include GPS coordinates in a form
+
+To collect the GPS coordinates, use the syntax below: 
+
+| name | label | 
+| ------ | ------ | 
+| location | Collect the GPS coordinates |  
+
+**Requirements for collecting GPS coordinates:**
+* Can only be collected on GPS enabled mobile phones
+* Data connection either Wi-Fi and mobile network
+ 
+### How to add media files (image,audio and video) to forms
+
+Media files can be used as part of the survey questions. The file can either be an image,a video or an audio file. The media files are uploaded to formhub in the **Media section** of the form's page. The filenames are referenced from the xls form in a **media column**.
+
+The xlsform syntax can be illustrated as follows:
+
+**Survey worksheet:**
+
+| type | name | label  | hint | audio |
+| ------ | ------ | ------ | ------ | ------ | 
+| select_one birds |  bird | What bird did you see? | Some birds have included images or audio. | question.wav  |
+
+
+
