@@ -2,7 +2,7 @@
 
 The new cascading select uses the **select_one** fields and has a **choice_filter** column
 
-### Survey worksheet:  
+**Survey worksheet:**
 
 | type | name | label | choice_filter | 
 | ------ | ------ | -----  |------  |
@@ -10,7 +10,7 @@ The new cascading select uses the **select_one** fields and has a **choice_filte
 |  select_one country |  cities  | Cities | country=${country} |
 
 
-### Choices worksheet:
+**Choices worksheet:**
 
 | list name | name | label | country |
 | ------ | ------ | ------ | ------ |
@@ -28,3 +28,9 @@ The new cascading select uses the **select_one** fields and has a **choice_filte
 | cities | daegu | Daegu | southkorea |
 
 See the new cascading select illustrated in this xls form [New Cascading Select](https://formhub.org/formhub_demo/forms/new_cascading_example)
+
+### Multiple language support in cascades
+
+The new form of cascading selects supports multiple languages. Create a label column for each of the languages on the survey and choices worksheets. The syntax for multiple languages in cascades is as follows: 
+
+**Survey worksheet:**
