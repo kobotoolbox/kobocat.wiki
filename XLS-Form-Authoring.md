@@ -57,5 +57,37 @@ The new form of cascading selects supports multiple languages. Create a label co
 | cities | seoul | Seoul | Seoul | southkorea |
 | cities | daegu | Daegu | Daegu | southkorea |
 
+### How to include signatures in forms
 
+Some forms may require signatures or validation by one or more actors. With ODK collect, it is possible to collect a digital signature presented directly on the screen of a Smartphone or of a tablet. 
+
+The syntax to include signatures in form is as follows:
+
+| type | name | label | appearance |
+| ------ | ------ | ------ | ------ |
+| image | signature | Signature | signature |
+
+**Example of the capture of signature on an Android phone:**
+
+For clear understanding on the capture of signature on an Android  phone, we will use the _consent_signature_ xls form.
+
+**How to capture signature on an Android phone**
+
+1. On ODK Collect main menu , select **Fill Blank Form**. You will be able to see a list of forms on your phone.
+1. Click on __**consent_signatures**__
+1. Tap the forward arrow button to proceed or swipe the screen (depending on your Navigation settings).
+1. After reading the consent, click on the checkbox to continue.
+1. To capture the signature click on **Gather Signature**, a blank screen will display as shown below.
+1. Sign by tracing designs with your fingertips.
+1. Then, click **Save** and **Close** if you are satisfied with the design, if you would like to redo the signature, click on the **Reset tab** and trace the design with your finger again.
+
+### Constraints
+
+In order to limit the digits of numbers in your survey you can use **regex()** function. This can only be done when the field type is **text** and the **appearance** field is specified as number so as to only show the numbers keypad on the Android device. 
+
+For example, if you would like to limit the phone number to only 10 digits the constraint is **regex(.,'[0-9]{10}')**. The xlsform syntax is illustrated as follows:
+
+| type | name | label | constraint  | appearance | 
+| ------ | ------ | ------ | ------ | ------ |
+|  text | phone_number | Phone number | regex(.,'[0-9]{10}') | numbers |
 
