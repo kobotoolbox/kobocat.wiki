@@ -123,9 +123,32 @@ The xlsform syntax can be illustrated as follows:
 | birds | kingfisher | Kingfisher | kingfisher.png |
 | birds | pigeon | Pigeon | pigeon.png | 
 
+The full Excel survey can be downloaded from [https://formhub.org/formhub_u/forms/Birds](https://formhub.org/formhub_u/forms/Birds). See  the webform on formhub [here](https://birds.enketo.formhub.org/webform).
+
+### Multiple choice questions
+
+Two types of multiple choice questions can be authored using XLSForms. The **select_one** type creates a question with one possible answer, while the **select_multiple** type creates a question with more than one possible answer. 
+
+#### Authoring questions using the select_one question type:
+
+1. Add three columns in the **choices** sheet namely:
+ * **list name** - contains the name of multiple choice list this choice belongs
+ * **name** - holds the value that will be submitted to the database if this choice is selected.
+ * **label** - is what will appear on the phone for this choice.
+1. Add a select one question to your survey, where the question type should be **select_one list_name**, **list name** must match a list from the choices worksheet.
+
+On the **survey worksheet**:
 
 
+**Select_one** question type on an Android phone:
 
+#### Authoring questions using the select_multiple question type:
 
+1. Apply step 1 as in select_one question
+1. Add a select multiple question to your survey, where the question type should be **select_multiple list_name**,  **list name** must match a list from the choices worksheet.
 
+On the **choices** worksheet the syntax is as follows:
 
+**Select_multiple** question type on an Android phone:
+
+As shown in the above examples, **select_multiple** question appears with squares while the **select_one** question displays circles.
