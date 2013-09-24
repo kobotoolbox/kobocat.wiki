@@ -18,8 +18,6 @@ Welcome to the ona wiki!
 * [Updating forms](https://github.com/onaio/ona/wiki/Updating-forms)
 * [How to share forms](https://github.com/onaio/ona/wiki/How-to-share-forms)
 
-[Encrypted forms](https://github.com/onaio/ona/wiki/Encrypted-forms)
-
 #### XLSForm Authoring
 
 * [Constraints](https://github.com/onaio/ona/wiki/Constraints)
@@ -29,14 +27,15 @@ Welcome to the ona wiki!
 * [New cascading selects](https://github.com/onaio/ona/wiki/New-cascading-selects)
 * [How the settings tab works](https://github.com/onaio/ona/wiki/How-the-settings-tab-works) 
 
-
 #### Analyzing submitted data
 
 * [Viewing submitted data](https://github.com/onaio/ona/wiki/Viewing-submitted-data)
 * [How to use the Map View](https://github.com/onaio/ona/wiki/How-to-use-the-Map-View)
 
-
+#### Other 
 
 [How sms works on Ona](https://github.com/onaio/ona/wiki/How-SMS-works-on-Ona)
 
 [How to add media files to forms](https://github.com/onaio/ona/wiki/How-to-add-media-files-to-forms)
+
+[Encrypted forms](https://github.com/onaio/ona/wiki/Encrypted-forms)
