@@ -1,4 +1,3 @@
-
 We are excited to add support for encrypted forms to Formhub.  Encrypted forms work by encrypting the data on the phone the moment it is saved.  Data sent to formhub is encrypted and completely inaccessible to anyone not possessing the private key.  In this case,  Formhub serves simply as a storage locker for your encrypted files - a place to upload and then download for later for local decryption ([using ODK Briefcase](http://blog.formhub.org/2013/06/27/formhub-supports-odk-briefcase/)).   Since the form submissions are encrypted, it means, however, anything that requires access to the data like the map view or data export won't work within Formhub.  The extra level of security makes using Formhub in a way to collect sensitive data while meeting IRB protocols possible.  This has been a major request from our University colleagues so we are particularly excited to announce support for this important feature.
 
 ## How it Works?
@@ -39,10 +38,13 @@ To generate the Rsa public-private key pairs  you can use the OpenSSL software p
 
 1. Open a Windows 'cmd' window.
 1. Type the following command: cd C:\OpenSSL-Win32\bin to change to the /bin directory in the OpenSSL directory.
+![](http://farm8.staticflickr.com/7290/9915295964_70b9ec8114_o.png)
 1. Create a 2048-bit private key and write it to the **MyPrivateKey.pem** file by typing the following command, then press **Enter**.
 _openssl genpkey -out MyPrivateKey.pem -outform PEM -algorithm RSA -pkeyopt rsa_keygen_bits:2048_
+![](http://farm8.staticflickr.com/7309/9915249576_a8994127af_o.png)
 1. Then, extract the public key for above private key. Type following command then press **Enter**: 
 _openssl rsa -in MyPrivateKey.pem -inform PEM -out MyPublicKey.pem -outform PEM -pubout_
+![](http://farm8.staticflickr.com/7309/9915249576_a8994127af_o.png)
 1. You have now generated two files that is:
 * **MyPrivateKey.pem **- your private key that you need to move to a secure location.
 * **MyPublicKey.pem **- your public key, that you can share with anyone you want to share information securely
