@@ -1,6 +1,6 @@
 * In ODK Collect's Main Menu, press the Menu button on your device
 * Select **General Settings**
-* Scroll down until you get to the _User Interface_
+* Scroll down until you get to the **User Interface**
 * Click on **Navigation**
 
 ![](http://farm4.staticflickr.com/3692/9786581111_99ae397bb4_o.png)
