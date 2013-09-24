@@ -36,7 +36,7 @@ The submitted data will be displayed in a table as shown below:
 
 There are two ways of submitting finalized surveys:
 
-1. Using your mobile with [ODK Collect](https://github.com/onaio/ona/wiki/ODK-Collect)
+1. Using your mobile with [ODK Collect](https://github.com/onaio/ona/wiki/How-to-submit-data-using-ODK-Collect)
 1. Using the web form version
 
 #### Web form
