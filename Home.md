@@ -19,3 +19,5 @@ Welcome to the ona wiki!
 [Constraints](https://github.com/onaio/ona/wiki/Constraints)
 
 [How to include GPS coordinates in a form](https://github.com/onaio/ona/wiki/How-to-include-GPS-coordinates-in-a-form)
+
+[How to add media files to forms](https://github.com/onaio/ona/wiki/How-to-add-media-files-to-forms)
