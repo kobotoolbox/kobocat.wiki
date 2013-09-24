@@ -12,4 +12,4 @@ In ODK Collect’s Main Menu:
 
 ![](http://farm3.staticflickr.com/2856/9783940583_2cb8c9ba8f_o.png)
 
-You can now be able to view the submission on the **Published Forms**on your Ona account.
+You can now be able to view the submission on the **Published Forms** on your Ona account.
