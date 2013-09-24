@@ -1,4 +1,3 @@
-
 Media files can be used as part of the survey questions. The file can either be an image,a video or an audio file. The media files are uploaded to formhub in the **Media section** of the form's page. The filenames are referenced from the xls form in a **media column**.
 
 The xlsform syntax can be illustrated as follows:
