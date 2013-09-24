@@ -22,6 +22,8 @@ Welcome to the ona wiki!
 
 [How to include GPS coordinates in a form](https://github.com/onaio/ona/wiki/How-to-include-GPS-coordinates-in-a-form)
 
+[How sms works on Ona](https://github.com/onaio/ona/wiki/How-SMS-works-on-Ona)
+
 [How to add media files to forms](https://github.com/onaio/ona/wiki/How-to-add-media-files-to-forms)
 
 [Multiple choice questions](https://github.com/onaio/ona/wiki/Multiple-choice-questions)
