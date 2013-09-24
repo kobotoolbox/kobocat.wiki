@@ -37,17 +37,17 @@ To generate the Rsa public-private key pairs  you can use the OpenSSL software p
 **How to generate rsa key for use with encrypted forms on formhub**
 
 1. Open a Windows 'cmd' window.
-1. Type the following command: cd C:\OpenSSL-Win32\bin to change to the /bin directory in the OpenSSL directory.
+1. Type the following command: _cd C:\OpenSSL-Win32\bin_ to change to the /bin directory in the OpenSSL directory.
 ![](http://farm8.staticflickr.com/7290/9915295964_70b9ec8114_o.png)
-1. Create a 2048-bit private key and write it to the **MyPrivateKey.pem** file by typing the following command, then press **Enter**.
+1. Create a 2048-bit private key and write it to the **MyPrivateKey.pem** file by typing the following command, then press **Enter**:
 _openssl genpkey -out MyPrivateKey.pem -outform PEM -algorithm RSA -pkeyopt rsa_keygen_bits:2048_
 ![](http://farm8.staticflickr.com/7309/9915249576_a8994127af_o.png)
 1. Then, extract the public key for above private key. Type following command then press **Enter**: 
 _openssl rsa -in MyPrivateKey.pem -inform PEM -out MyPublicKey.pem -outform PEM -pubout_
 ![](http://farm8.staticflickr.com/7309/9915249576_a8994127af_o.png)
 1. You have now generated two files that is:
-* **MyPrivateKey.pem**- your private key that you need to move to a secure location.
-* **MyPublicKey.pem**- your public key, that you can share with anyone you want to share information securely
+* **MyPrivateKey.pem** - your private key that you need to move to a secure location.
+* **MyPublicKey.pem** - your public key, that you can share with anyone you want to share information securely
 1. Open the **MyPublicKey.pem** with notepad, your public key is the uninterrupted very long string of characters e.g _Tjhfur1K9+BRQ2USezIPbtyahbfuNqviI5Suhm8maA3JoELRHj9psjf/oNWoG87aFtKNbLrRaCEDPoFMDC9NEzWlv5L49BygeieMu/wg/rtMT0M0kgDbKxw5weJJgyb9P41aMsrqAAAAB3NzaC1yc2EAAAADAQABAAABAQDfNoFX7bh3bfdW6lGfDht1Ea8PUBLKYjugbHN5jS7j5fHV6dexM+kzvITVgoyjhhKPXeCbaT62vD/saTqJFXJzlysnZ24fqxNkjreO5K5EQ9c3ggwqML06+AKrFUSP5jpnyJJH8btNwKl6D5pG4ZseHwDUKzZtaextPTNQz67kdYIKdtCkCsQHVsy4xvy/A0jzfK3xyOkG6j+L_, this is what you will paste under the public_key field in your settings sheet on your xlsform.
 1. **MyPrivateKey.pem** is the file you will use when exporting the submissions using ODK Briefcase.
 
