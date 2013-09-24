@@ -37,6 +37,4 @@ Welcome to the ona wiki!
 
 [How sms works on Ona](https://github.com/onaio/ona/wiki/How-SMS-works-on-Ona)
 
-[How to add media files to forms](https://github.com/onaio/ona/wiki/How-to-add-media-files-to-forms)
-
 [Encrypted forms](https://github.com/onaio/ona/wiki/Encrypted-forms)
