@@ -2,8 +2,6 @@ Welcome to the ona wiki!
 
 #### Ona Website Usage
 
-[Ona website usage](https://github.com/onaio/ona/wiki/Ona-Website-Usage)
-
 * [How to Sign up for an Ona account](https://github.com/onaio/ona/wiki/How-to-Sign-up-for-an-Ona-account)
 * [How to Sign in](https://github.com/onaio/ona/wiki/How-to-Sign-in)
 * [Managing your account](https://github.com/onaio/ona/wiki/Managing-your-account)
