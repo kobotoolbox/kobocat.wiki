@@ -26,7 +26,7 @@ See below the tabular notation of the settings tab on the xlsform:
 The syntax for the settings sheet on an xlsform is shown by the image below:
 ![](http://farm6.staticflickr.com/5524/9800880714_abc61d5b1d.jpg)
 
-You can also have a look at the [encrypted forms](https://github.com/onaio/ona/wiki/Encrypted-forms) to see how the settings tab works.
+You can also have a look at [encrypted forms](https://github.com/onaio/ona/wiki/Encrypted-forms) to see how the settings tab works.
 
 
 
