@@ -1,5 +1,7 @@
 Welcome to the ona wiki!
 
+[Encrypted forms](https://github.com/onaio/ona/wiki/Encrypted-forms)
+
 [Ona website usage](https://github.com/onaio/ona/wiki/Ona-Website-Usage)
 
 [ODK Collect](https://github.com/onaio/ona/wiki/ODK-Collect)
