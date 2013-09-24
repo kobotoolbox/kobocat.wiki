@@ -1,14 +1,30 @@
 Welcome to the ona wiki!
 
-[Encrypted forms](https://github.com/onaio/ona/wiki/Encrypted-forms)
+#### Ona Website Usage
 
 [Ona website usage](https://github.com/onaio/ona/wiki/Ona-Website-Usage)
+
+* [How to Sign up for an Ona account](https://github.com/onaio/ona/wiki/How-to-Sign-up-for-an-Ona-account)
+* [How to Sign in](https://github.com/onaio/ona/wiki/How-to-Sign-in)
+* 
+
+[Encrypted forms](https://github.com/onaio/ona/wiki/Encrypted-forms)
+
+#### XLSForm Authoring
+
+* [Constraints](https://github.com/onaio/ona/wiki/Constraints)
+* [How to include signatures in forms](https://github.com/onaio/ona/wiki/How-to-include-signatures-in-forms)
+* [How to include GPS coordinates in a form](https://github.com/onaio/ona/wiki/How-to-include-GPS-coordinates-in-a-form)
+* [Multiple choice questions](https://github.com/onaio/ona/wiki/Multiple-choice-questions)
+* [New cascading selects](https://github.com/onaio/ona/wiki/New-cascading-selects)
+
+#### ODK Collect
 
 [ODK Collect](https://github.com/onaio/ona/wiki/ODK-Collect)
 
 [How to use the Map View](https://github.com/onaio/ona/wiki/How-to-use-the-Map-View)
 
-[New cascading selects](https://github.com/onaio/ona/wiki/New-cascading-selects)
+
 
 [How the settings tab works](https://github.com/onaio/ona/wiki/How-the-settings-tab-works)
 
@@ -16,14 +32,8 @@ Welcome to the ona wiki!
 
 [Viewing submitted data](https://github.com/onaio/ona/wiki/Viewing-submitted-data)
 
-[How to include signatures in forms](https://github.com/onaio/ona/wiki/How-to-include-signatures-in-forms)
 
-[Constraints](https://github.com/onaio/ona/wiki/Constraints)
-
-[How to include GPS coordinates in a form](https://github.com/onaio/ona/wiki/How-to-include-GPS-coordinates-in-a-form)
 
 [How sms works on Ona](https://github.com/onaio/ona/wiki/How-SMS-works-on-Ona)
 
 [How to add media files to forms](https://github.com/onaio/ona/wiki/How-to-add-media-files-to-forms)
-
-[Multiple choice questions](https://github.com/onaio/ona/wiki/Multiple-choice-questions)
