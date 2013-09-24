@@ -1,4 +1,4 @@
-To fill the form:
+To fill out a blank form:
 
 * Go back to **ODK Collect’s Main Menu**
 * Select **Fill Blank Form**
