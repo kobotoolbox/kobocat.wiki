@@ -3,7 +3,7 @@ Welcome to the ona wiki!
 #### ODK Collect
 
 * [How to install ODK Collect](https://github.com/onaio/ona/wiki/How-to-install-ODK-Collect)
-* [Configuring ODK collect with your Ona account](https://github.com/onaio/ona/wiki/Configuring-ODK-collect-with-your-Ona-account)
+* [Configuring ODK Collect with your Ona account](https://github.com/onaio/ona/wiki/Configuring-ODK-Collect-with-your-Ona-account)
 * [Accessing published forms](https://github.com/onaio/ona/wiki/Accessing-published-forms)
 * [How to fill out forms](https://github.com/onaio/ona/wiki/How-to-fill-out-forms)
 * [How to submit data](https://github.com/onaio/ona/wiki/How-to-submit-data)
