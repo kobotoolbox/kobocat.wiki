@@ -16,6 +16,7 @@ Welcome to the ona wiki!
 * [Managing your account](https://github.com/onaio/ona/wiki/Managing-your-account)
 * [How to publish forms on Ona](https://github.com/onaio/ona/wiki/How-to-publish-forms-on-Ona)
 * [Updating forms](https://github.com/onaio/ona/wiki/Updating-forms)
+* [How to share forms](https://github.com/onaio/ona/wiki/How-to-share-forms)
 
 [Encrypted forms](https://github.com/onaio/ona/wiki/Encrypted-forms)
 
@@ -26,18 +27,13 @@ Welcome to the ona wiki!
 * [How to include GPS coordinates in a form](https://github.com/onaio/ona/wiki/How-to-include-GPS-coordinates-in-a-form)
 * [Multiple choice questions](https://github.com/onaio/ona/wiki/Multiple-choice-questions)
 * [New cascading selects](https://github.com/onaio/ona/wiki/New-cascading-selects)
+* [How the settings tab works](https://github.com/onaio/ona/wiki/How-the-settings-tab-works) 
 
 
+#### Analyzing submitted data
 
-[How to use the Map View](https://github.com/onaio/ona/wiki/How-to-use-the-Map-View)
-
-
-
-[How the settings tab works](https://github.com/onaio/ona/wiki/How-the-settings-tab-works)
-
-[How to share forms](https://github.com/onaio/ona/wiki/How-to-share-forms)
-
-[Viewing submitted data](https://github.com/onaio/ona/wiki/Viewing-submitted-data)
+* [Viewing submitted data](https://github.com/onaio/ona/wiki/Viewing-submitted-data)
+* [How to use the Map View](https://github.com/onaio/ona/wiki/How-to-use-the-Map-View)
 
 
 
