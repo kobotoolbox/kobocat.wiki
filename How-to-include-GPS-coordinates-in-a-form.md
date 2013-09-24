@@ -6,5 +6,5 @@ To collect the GPS coordinates, use the syntax below:
 
 **Requirements for collecting GPS coordinates:**
 
-1. GPS enabled mobile phones
-1. Data connection either Wi-Fi and mobile network
+1. GPS enabled mobile phones.
+1. Data connection either Wi-Fi and mobile network.
