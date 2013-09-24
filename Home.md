@@ -24,8 +24,9 @@ Welcome to the ona wiki!
 * [How to include signatures in forms](https://github.com/onaio/ona/wiki/How-to-include-signatures-in-forms)
 * [How to include GPS coordinates in a form](https://github.com/onaio/ona/wiki/How-to-include-GPS-coordinates-in-a-form)
 * [Multiple choice questions](https://github.com/onaio/ona/wiki/Multiple-choice-questions)
-* [New cascading selects](https://github.com/onaio/ona/wiki/New-cascading-selects)
 * [How the settings tab works](https://github.com/onaio/ona/wiki/How-the-settings-tab-works) 
+* [How to add media files to forms](https://github.com/onaio/ona/wiki/How-to-add-media-files-to-forms)
+* [New cascading selects](https://github.com/onaio/ona/wiki/New-cascading-selects)
 
 #### Analyzing submitted data
 
