@@ -13,3 +13,5 @@ Welcome to the ona wiki!
 [How to share forms](https://github.com/onaio/ona/wiki/How-to-share-forms)
 
 [Viewing submitted data](https://github.com/onaio/ona/wiki/Viewing-submitted-data)
+
+[How to include signatures in forms](https://github.com/onaio/ona/wiki/How-to-include-signatures-in-forms)
