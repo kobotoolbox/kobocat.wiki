@@ -6,7 +6,7 @@ Welcome to the ona wiki!
 
 [How to use the Map View](https://github.com/onaio/ona/wiki/How-to-use-the-Map-View)
 
-[XLS Form Authoring](https://github.com/onaio/ona/wiki/XLS-Form-Authoring)
+[New cascading selects](https://github.com/onaio/ona/wiki/New-cascading-selects)
 
 [How the settings tab works](https://github.com/onaio/ona/wiki/How-the-settings-tab-works)
 
