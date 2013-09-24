@@ -26,20 +26,8 @@ See below the tabular notation of the settings tab on the xlsform:
 The syntax for the settings sheet on an xlsform is shown by the image below:
 ![](http://farm6.staticflickr.com/5524/9800880714_abc61d5b1d.jpg)
 
-For **encrypted forms**, the settings tab has the following column headers:
-* id_string
-* public_key 
-* submission url
+You can also have a look at the [encrypted forms](https://github.com/onaio/ona/wiki/Encrypted-forms) to see how the settings tab works.
 
-See below the tabular notation of the settings sheet on an encrypted xlsform:
-
-| id_string | submission url | public_key |
-| ------ | ------ | ------ |
-| transport_encrypted | https://formhub.org/formhub_demo/submission |  |
-
-The syntax for the settings sheet on a form is shown by the image below:
-
-![](http://farm6.staticflickr.com/5449/9236043481_4c5e58a22d.jpg)
 
 
 
