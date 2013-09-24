@@ -15,3 +15,5 @@ Welcome to the ona wiki!
 [Viewing submitted data](https://github.com/onaio/ona/wiki/Viewing-submitted-data)
 
 [How to include signatures in forms](https://github.com/onaio/ona/wiki/How-to-include-signatures-in-forms)
+
+[Constraints](https://github.com/onaio/ona/wiki/Constraints)
