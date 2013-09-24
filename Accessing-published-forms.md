@@ -3,7 +3,7 @@ After authoring  XLS forms and having them published on Ona, you can be able to 
 **Steps**
 
 * Open ODK Collect
-* Confirm the url of your formhub account, your username and password , in **Server Settings** as explained above.
+* Confirm the url of your formhub account, your username and password , in **Server Settings** as explained [here](https://github.com/onaio/ona/wiki/Configuring-ODK-collect-with-your-Ona-account).
 * Go back to the ODK Collect’s Main Menu and click on **Get Blank Form**
 
 ![](http://farm3.staticflickr.com/2893/9783297501_b01aa2c2b3_o.png)
