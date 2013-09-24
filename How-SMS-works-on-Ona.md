@@ -44,16 +44,24 @@ For the **Settings** worksheet, have a look at the **Optional Settings** section
 
 Upload the form to your Ona account, two messages in green will be displayed as shown on the image below:
 
+![](http://farm3.staticflickr.com/2871/9915195776_de3465038e_o.png)
+
 #### How to setup an SMS gateway to send sms messages from Ona
 
 After uploading the SMS compatible form to Ona:
 
-1. Double click on the form to go to the forms page.
-1. Scroll down to the **SMS Support** section.
-1. Enable SMS Support by selecting yes on the dropdown list.
-1. Confirm that **SMS Keyword** matches the one you had created on the **Settings** worksheet of your xls form.
-1. Click on **Save Changes**.
-1. Select the **SMS API**; you can select either use:
+* Double click on the form to go to the forms page.
+* Scroll down to the **SMS Support** section.
+
+![](http://farm8.staticflickr.com/7407/9915246054_87892fe592_o.png)
+
+* Enable SMS Support by selecting yes on the dropdown list.
+
+![](http://farm3.staticflickr.com/2864/9915344523_937bdca246_o.png)
+
+* Confirm that **SMS Keyword** matches the one you had created on the **Settings** worksheet of your xls form.
+* Click on **Save Changes**.
+* Select the **SMS API**; you can select either use:
 * The URL containing only your **username**
 * The URL  that includes the form’s **id_string**
 
