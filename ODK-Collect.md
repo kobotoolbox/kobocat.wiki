@@ -15,6 +15,7 @@ Below are steps that can be followed to install ODK collect:
 ![](http://farm6.staticflickr.com/5484/9783166236_7728e0e206.jpg)
 
 *  Click **Accept**,  to start the download.
+
 ![](http://farm6.staticflickr.com/5446/9783271236_3af871bf2f.jpg)
 *  You can drag the ODK Collect application to your Home Screen, its icon is shown in the figure below:
 
@@ -27,9 +28,11 @@ Below are steps that can be followed to install ODK collect:
 ![](http://farm4.staticflickr.com/3726/9783153995_aa1b325bf8_n.jpg)
 1. In **ODK Collect’s Main Menu**, press the Menu button on your device
 1. Select **General Settings**
+
 ![](http://farm8.staticflickr.com/7419/9783165195_7fc5bd4fdf_o.png)
 1. On Server Settings, type the server url.
 For the url use: _https://ona.io/YOUR_ONA_USERNAME_ as the url.
+
 ![](http://farm6.staticflickr.com/5345/9783170805_9cc6ae7a7c_n.jpg)
 1. Enter your Ona username and password.
 You can now be able to get forms and submit your data to Ona.
@@ -44,13 +47,17 @@ After authoring  XLS forms and having them published on Ona, you can be able to 
 1. Open ODK Collect
 1. Confirm the url of your formhub account, your username and password , in **Server Settings** as explained above.
 1. Go back to the ODK Collect’s Main Menu and click on **Get Blank Form**
+
 ![](http://farm3.staticflickr.com/2893/9783297501_b01aa2c2b3_o.png)
 1. All the published forms on your Ona account will be displayed
+
 ![](http://farm4.staticflickr.com/3748/9783208226_d498b9a1f7_o.png)
 1. Click on the checkbox to select the form you are interested in.
 (There is no limit to the number of forms one can select)
+
 ![](http://farm6.staticflickr.com/5513/9783552694_8d40bd21b5_o.png)
 1. Then, click on **Get Selected** to download the form to your device.
+
 ![](http://farm3.staticflickr.com/2807/9783550435_0cfe676d99_o.png)
 1. The download result will pop-up to show if the form was successfully downloaded as shown below:
 
