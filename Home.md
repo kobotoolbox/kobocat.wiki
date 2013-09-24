@@ -6,7 +6,7 @@ Welcome to the ona wiki!
 * [Configuring ODK Collect with your Ona account](https://github.com/onaio/ona/wiki/Configuring-ODK-Collect-with-your-Ona-account)
 * [Accessing published forms using ODK Collect](https://github.com/onaio/ona/wiki/Accessing-published-forms-using-ODK-Collect)
 * [How to fill out forms](https://github.com/onaio/ona/wiki/How-to-fill-out-forms)
-* [How to submit data](https://github.com/onaio/ona/wiki/How-to-submit-data)
+* [How to submit data using ODK Collect](https://github.com/onaio/ona/wiki/How-to-submit-data-using-ODK-Collect)
 * [How to use the Navigation settings](https://github.com/onaio/ona/wiki/How-to-use-the-Navigation-settings)
 
 #### Ona Website Usage
