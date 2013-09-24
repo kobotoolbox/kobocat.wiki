@@ -4,7 +4,7 @@ Welcome to the ona wiki!
 
 [ODK Collect](https://github.com/onaio/ona/wiki/ODK-Collect)
 * [Configuring ODK collect with your Ona account](https://github.com/onaio/ona/wiki/Configuring-ODK-collect-with-your-Ona-account)
-* 
+* [Accessing published forms](https://github.com/onaio/ona/wiki/Accessing-published-forms)
 
 #### Ona Website Usage
 
