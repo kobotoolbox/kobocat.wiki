@@ -1,5 +1,11 @@
 Welcome to the ona wiki!
 
+#### ODK Collect
+
+[ODK Collect](https://github.com/onaio/ona/wiki/ODK-Collect)
+* [Configuring ODK collect with your Ona account](https://github.com/onaio/ona/wiki/Configuring-ODK-collect-with-your-Ona-account)
+* 
+
 #### Ona Website Usage
 
 * [How to Sign up for an Ona account](https://github.com/onaio/ona/wiki/How-to-Sign-up-for-an-Ona-account)
@@ -18,9 +24,7 @@ Welcome to the ona wiki!
 * [Multiple choice questions](https://github.com/onaio/ona/wiki/Multiple-choice-questions)
 * [New cascading selects](https://github.com/onaio/ona/wiki/New-cascading-selects)
 
-#### ODK Collect
 
-[ODK Collect](https://github.com/onaio/ona/wiki/ODK-Collect)
 
 [How to use the Map View](https://github.com/onaio/ona/wiki/How-to-use-the-Map-View)
 
