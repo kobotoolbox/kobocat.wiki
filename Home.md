@@ -27,6 +27,7 @@ Welcome to the ona wiki!
 * [How the settings tab works](https://github.com/onaio/ona/wiki/How-the-settings-tab-works) 
 * [How to add media files to forms](https://github.com/onaio/ona/wiki/How-to-add-media-files-to-forms)
 * [New cascading selects](https://github.com/onaio/ona/wiki/New-cascading-selects)
+* [Calculations](https://github.com/onaio/ona/wiki/Calculations)
 
 #### Analyzing submitted data
 
