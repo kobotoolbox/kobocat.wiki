@@ -42,7 +42,7 @@ To generate the Rsa public-private key pairs  you can use the OpenSSL software p
 1. Create a 2048-bit private key and write it to the **MyPrivateKey.pem** file by typing the following command, then press **Enter**:
 _openssl genpkey -out MyPrivateKey.pem -outform PEM -algorithm RSA -pkeyopt rsa_keygen_bits:2048_
 ![](http://farm8.staticflickr.com/7309/9915249576_a8994127af_o.png)
-1. Then, extract the public key for above private key. Type following command then press **Enter**: 
+1. Then, extract the public key for the above private key. Type the following command then press **Enter**: 
 _openssl rsa -in MyPrivateKey.pem -inform PEM -out MyPublicKey.pem -outform PEM -pubout_
 ![](http://farm8.staticflickr.com/7309/9915249576_a8994127af_o.png)
 1. You have now generated two files that is:
