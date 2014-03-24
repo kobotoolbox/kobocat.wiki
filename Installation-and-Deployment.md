@@ -40,8 +40,8 @@ Ubuntu 10.04
 ### Make directory structure and clone formhub:
 
 ```sh
-  mkdir -p ~/src/formhub-app
-  cd ~/src/formhub-app
+  mkdir -p ~/src/kobocat-app
+  cd ~/src/kobocat-app
   git clone https://github.com/kobotoolbox/kobocat.git
   cd kobocat
   git submodule init
