@@ -42,8 +42,8 @@ Ubuntu 10.04
 ```sh
   mkdir -p ~/src/formhub-app
   cd ~/src/formhub-app
-  git clone git://github.com/modilabs/formhub.git
-  cd formhub
+  git clone https://github.com/kobotoolbox/kobocat.git
+  cd kobocat
   git submodule init
   git submodule update
 ```
@@ -76,7 +76,7 @@ Ubuntu 10.04
 NOTE: If you inted to use special characters from other languages within your forms, or are unsure if you will, you shoud ensure your databse uses the utf-8 characterset by default e.g. for mysql
 
 ```sh
-  mysql> CREATE DATABASE formhub CHARACTER SET utf8;
+  mysql> CREATE DATABASE kobocat CHARACTER SET utf8;
   pip install -r requirements-s3.pip
   pip install -r requirements-ses.pip
 ```
