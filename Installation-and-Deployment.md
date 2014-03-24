@@ -3,7 +3,7 @@
 ```sh
   sudo apt-get update
   sudo apt-get upgrade
-  sudo apt-get install default-jre gcc git python-dev python-virtualenv libjpeg-dev libfreetype6-dev zlib1g-dev rabbitmq-server build-essential libxslt1-dev
+  sudo apt-get install default-jre gcc git python-dev python-virtualenv libjpeg-dev libfreetype6-dev zlib1g-dev rabbitmq-server build-essential libxslt1-dev postgresql-server-dev-9.1
 ```
 Note: please use the latest version of python 2.X.
 
