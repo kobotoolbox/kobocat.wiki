@@ -63,7 +63,7 @@ Ubuntu 10.04
   sudo ln -s /usr/lib/x86_64-linux-gnu/libfreetype.so /usr/lib/
   sudo ln -s /usr/lib/x86_64-linux-gnu/libz.so /usr/lib/
   sudo ln -s /usr/lib/x86_64-linux-gnu/libjpeg.so /usr/lib/
-  pip install -r requirements.pip
+  pip install -r requirements/common.pip # <-- is this necessary
 ```
 
 ### (OPTIONAL) For MySQL, s3, ses:
