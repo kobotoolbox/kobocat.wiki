@@ -54,7 +54,7 @@ Ubuntu 10.04
 
 ```sh
   pip install numpy  --use-mirrors
-  pip install -r requirements.pip
+  pip install -r requirements/common.pip
 ```
 
 (NB: PIL under virtualenv usually does not have some codecs compiled| to make sure jpeg codec is included)
