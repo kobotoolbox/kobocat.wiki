@@ -70,15 +70,15 @@ Ubuntu 10.04
 
 ```sh
   # apt-get install libmysqlclient-dev mysql-server
-  pip install -r requirements-mysql.pip
+  pip install -r requirements/mysql.pip
 ```
 
 NOTE: If you inted to use special characters from other languages within your forms, or are unsure if you will, you shoud ensure your databse uses the utf-8 characterset by default e.g. for mysql
 
 ```sh
   mysql> CREATE DATABASE kobocat CHARACTER SET utf8;
-  pip install -r requirements-s3.pip
-  pip install -r requirements-ses.pip
+  pip install -r requirements/s3.pip
+  pip install -r requirements/ses.pip
 ```
 ### (OPTIONAL) For PostgreSQL:
 
