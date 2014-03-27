@@ -1,6 +1,3 @@
-Contributing Code
-=================
-
 Use Test Driven Development
 ---------------------------
 
