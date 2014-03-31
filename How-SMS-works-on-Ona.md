@@ -1,4 +1,4 @@
-Ona allows users with low end phones or those who don’t have access to mobile data network  to  access surveys. For one to use SMS for data collection an sms enabled form needs to be designed.
+KoBoToolbox allows users with low end phones or those who don’t have access to mobile data network  to  access surveys. For one to use SMS for data collection an sms enabled form needs to be designed.
 
 ### How to create an sms enabled form
 
@@ -42,13 +42,13 @@ The sms option should be should be shorter than the value on the name columns.
 
 For the **Settings** worksheet, have a look at the **Optional Settings** section on [SMS Support](https://formhub.org/syntax/#9-sms-support).
 
-Upload the form to your Ona account, two messages in green will be displayed as shown on the image below:
+Upload the form to your KoBoToolbox account, two messages in green will be displayed as shown on the image below:
 
 ![](http://farm3.staticflickr.com/2871/9915195776_de3465038e_o.png)
 
-#### How to setup an SMS gateway to send sms messages from Ona
+#### How to setup an SMS gateway to send sms messages from KoBoToolbox
 
-After uploading the SMS compatible form to Ona:
+After uploading the SMS compatible form to KoBoToolbox:
 
 * Double click on the form to go to the forms page.
 * Scroll down to the **SMS Support** section.
@@ -65,7 +65,7 @@ After uploading the SMS compatible form to Ona:
 * The URL containing only your **username**
 * The URL  that includes the form’s **id_string**
 
-SMS APIs used by Ona include:
+SMS APIs used by KoBoToolbox include:
 
 * Telerivet
 * Text it
@@ -79,7 +79,6 @@ SMS APIs used by Ona include:
 1. Follow instructions to add an application with either URL:
   * _https://formhub.org/formhub_demo/sms_submission/telerivet_ (URL containing only your username)
   * _https://formhub.org/formhub_demo/forms/sms_test_form/sms_submission/telerivet_ (URL  that includes the form’s id_string)
-1. Then send an SMS Ona submission to your Telerivet phone number to create a submission on Ona.
-
+1. Then send an SMS KoBoToolbox submission to your Telerivet phone number to create a submission on KoBoToolbox.
 
 
