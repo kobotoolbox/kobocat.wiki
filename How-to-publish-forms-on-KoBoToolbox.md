@@ -1,4 +1,4 @@
-After authoring an excel form you can be able to upload the form to Ona.
+After authoring an excel form you can be able to upload the form to KoBoToolbox.
 ![Upload](http://farm8.staticflickr.com/7447/9782827585_e0b94c6e2f_o.png)
 
 Choose the xls file from your computer
