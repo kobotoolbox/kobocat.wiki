@@ -1,4 +1,3 @@
-
 Steps involved:
 
 * On the Home Screen of your device.
@@ -13,10 +12,9 @@ Steps involved:
 ![](http://farm8.staticflickr.com/7419/9783165195_7fc5bd4fdf_o.png)
 
 * On **Server Settings**, type the server url.
-For the url use: _https://ona.io/YOUR_ONA_USERNAME_ as the url.
+For the url use: _https://kobotoolbox.org/YOUR_USERNAME_ as the url.
 
 ![](http://farm6.staticflickr.com/5345/9783170805_9cc6ae7a7c_n.jpg)
 
-* Enter your Ona **username** and **password**.
-You can now be able to get forms and submit your data to Ona.
-
+* Enter your KoBoToolbox **username** and **password**.
+You can now be able to get forms and submit your data to KoBoToolbox.
