@@ -1,4 +1,4 @@
-Go to the [Sign up](https://www.kobotoolbox.org/accounts/register/) page and register for a KoBoToolbox account.
+Go to the Sign up page and register for a KoBoToolbox account.
 After you have registered for an account, check your email for the confirmation link. 
 Open the email and click on the link to activate the account as shown below:
 
